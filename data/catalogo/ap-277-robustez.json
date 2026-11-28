@@ -1,0 +1,34 @@
+{
+  "slug": "ap-277-robustez",
+  "titulo": "Bolivia: respuesta del crédito y de los precios a un aumento de 10 % del saldo de OMA en 27 estimaciones",
+  "subtitulo": "A doce meses, en puntos porcentuales: valor central, banda del 68 % (trazo grueso) y del 90 % (trazo fino); la franja crema es el margen de equivalencia de ±0,25",
+  "categoria": "monetario",
+  "fuente": "Fuente: Elaboración propia con datos del BCB (sector monetario, Boletín Estadístico, resultados de subasta y reporte semanal de operaciones de mercado abierto), del INE, del FMI, de la Reserva Federal y del Banco Mundial. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 277.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-277",
+    "Bolivia",
+    "Banco Central de Bolivia",
+    "operaciones de mercado abierto",
+    "robustez",
+    "crédito",
+    "precios",
+    "VECM"
+  ],
+  "fecha": "2026-11-28",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-277-robustez.png",
+  "thumb": "thumbs/ap-277-robustez.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-277/robustez.csv",
+  "grupo": "Asuntos Públicos N.º 277",
+  "enlace": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/#robustez",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 277",
+  "documento": {
+    "numero": "AP-277",
+    "titulo": "Limitaciones de la Política Monetaria del Banco Central de Bolivia",
+    "url": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-277-limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia.pdf"
+  }
+}

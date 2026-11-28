@@ -1,0 +1,35 @@
+{
+  "slug": "ap-277-series",
+  "titulo": "Bolivia: seis series de la política monetaria, 2008–2026",
+  "subtitulo": "Precio de exportación del gas, saldo de OMA, crédito real al sector privado, reservas, tasa de OMA a 91 días y crédito neto del BCB al sector público, con los episodios del período",
+  "categoria": "monetario",
+  "fuente": "Fuente: Elaboración propia con datos del BCB (sector monetario, Boletín Estadístico, resultados de subasta y reporte semanal de operaciones de mercado abierto), del INE, del FMI, de la Reserva Federal y del Banco Mundial. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 277.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-277",
+    "Bolivia",
+    "Banco Central de Bolivia",
+    "operaciones de mercado abierto",
+    "saldo de OMA",
+    "tasa de OMA",
+    "reservas internacionales",
+    "crédito",
+    "gas"
+  ],
+  "fecha": "2026-11-28",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-277-series.png",
+  "thumb": "thumbs/ap-277-series.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-277/series.csv",
+  "grupo": "Asuntos Públicos N.º 277",
+  "enlace": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/#series",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 277",
+  "documento": {
+    "numero": "AP-277",
+    "titulo": "Limitaciones de la Política Monetaria del Banco Central de Bolivia",
+    "url": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-277-limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia.pdf"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "ap-277-respuestas",
+  "titulo": "Bolivia: respuesta de seis variables a un aumento de 10 % del saldo de OMA",
+  "subtitulo": "Diferencia frente a lo que habría pasado sin el apretón, de 0 a 36 meses, en el modelo principal (VECM): mediana, bandas del 68 % y del 90 % y banda simultánea",
+  "categoria": "monetario",
+  "fuente": "Fuente: Elaboración propia con datos del BCB (sector monetario, Boletín Estadístico, resultados de subasta y reporte semanal de operaciones de mercado abierto), del INE, del FMI, de la Reserva Federal y del Banco Mundial. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 277.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-277",
+    "Bolivia",
+    "Banco Central de Bolivia",
+    "operaciones de mercado abierto",
+    "respuesta al impulso",
+    "VECM",
+    "crédito",
+    "tasa de OMA"
+  ],
+  "fecha": "2026-11-28",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-277-respuestas.png",
+  "thumb": "thumbs/ap-277-respuestas.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-277/respuestas.csv",
+  "grupo": "Asuntos Públicos N.º 277",
+  "enlace": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/#respuestas",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 277",
+  "documento": {
+    "numero": "AP-277",
+    "titulo": "Limitaciones de la Política Monetaria del Banco Central de Bolivia",
+    "url": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-277-limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia.pdf"
+  }
+}

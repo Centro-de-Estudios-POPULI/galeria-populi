@@ -1,0 +1,33 @@
+{
+  "slug": "ap-277-liquidez",
+  "titulo": "Bolivia: exceso de liquidez, 2008–2026, y respuesta del crédito según el régimen de liquidez",
+  "subtitulo": "El exceso de liquidez —⁠M’2 real sobre su demanda de largo plazo⁠— y el umbral que separa los dos grupos de meses; la respuesta del crédito al apretón en cada grupo, con la banda del 68 %",
+  "categoria": "monetario",
+  "fuente": "Fuente: Elaboración propia con datos del BCB (sector monetario, Boletín Estadístico, resultados de subasta y reporte semanal de operaciones de mercado abierto), del INE, del FMI, de la Reserva Federal y del Banco Mundial. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 277.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-277",
+    "Bolivia",
+    "Banco Central de Bolivia",
+    "exceso de liquidez",
+    "VAR por umbrales",
+    "crédito",
+    "operaciones de mercado abierto"
+  ],
+  "fecha": "2026-11-28",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-277-liquidez.png",
+  "thumb": "thumbs/ap-277-liquidez.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-277/exceso-liquidez.csv",
+  "grupo": "Asuntos Públicos N.º 277",
+  "enlace": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/#liquidez",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 277",
+  "documento": {
+    "numero": "AP-277",
+    "titulo": "Limitaciones de la Política Monetaria del Banco Central de Bolivia",
+    "url": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-277-limitaciones-de-la-politica-monetaria-del-banco-central-de-bolivia.pdf"
+  }
+}
