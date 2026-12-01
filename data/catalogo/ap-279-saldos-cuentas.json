@@ -1,0 +1,34 @@
+{
+  "slug": "ap-279-saldos-cuentas",
+  "titulo": "Bolivia: saldos de las cuentas fiscales de municipios, gobernaciones y universidades en el Banco Unión, 2025–⁠2026",
+  "subtitulo": "Millones de bolivianos a fin de cada mes, en moneda nacional",
+  "categoria": "fiscal",
+  "fuente": "Fuente: Elaboración propia con base en el MEFP, Monitoreo de saldos de cuentas fiscales de la administración pública no financiera en el Banco Unión (cuadro 1, reportes de diciembre de 2025 y octubre de 2026). Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 279.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-279",
+    "Bolivia",
+    "cuentas fiscales",
+    "depósitos",
+    "municipios",
+    "gobernaciones",
+    "universidades",
+    "Banco Unión"
+  ],
+  "fecha": "2026-12-01",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-279-saldos-cuentas.png",
+  "thumb": "thumbs/ap-279-saldos-cuentas.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-279/saldos-cuentas.csv",
+  "grupo": "Asuntos Públicos N.º 279",
+  "enlace": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/#saldos-cuentas",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 279",
+  "documento": {
+    "numero": "AP-279",
+    "titulo": "¿De dónde vino el ajuste? Las cuentas fiscales de 2026, la ejecución del presupuesto y la deuda flotante",
+    "url": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-279-de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante.pdf"
+  }
+}

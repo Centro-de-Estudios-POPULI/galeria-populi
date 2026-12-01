@@ -1,0 +1,33 @@
+{
+  "slug": "ap-279-deficit-anual",
+  "titulo": "Bolivia: déficit global del sector público no financiero de enero a agosto y de septiembre a diciembre, 2017–⁠2026",
+  "subtitulo": "En porcentaje del PIB de cada año. 2026: enero a agosto observado; septiembre a diciembre, si el resto del año sigue el calendario mediano de 2017–⁠2025",
+  "categoria": "fiscal",
+  "fuente": "Fuente: Elaboración propia con base en el MEFP, Ejecución del Sector Público No Financiero (2026, preliminar a agosto); PIB: INE (2017–⁠2025) y proyección del FMI, Informe de País 26/259 (2026). La proyección de 2026 aplica a enero–agosto la parte del año que los ingresos y los gastos suelen hacer hasta agosto. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 279.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-279",
+    "Bolivia",
+    "déficit fiscal",
+    "sector público no financiero",
+    "estacionalidad",
+    "2026"
+  ],
+  "fecha": "2026-12-01",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-279-deficit-anual.png",
+  "thumb": "thumbs/ap-279-deficit-anual.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-279/deficit-anual.csv",
+  "grupo": "Asuntos Públicos N.º 279",
+  "enlace": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/#deficit-anual",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 279",
+  "documento": {
+    "numero": "AP-279",
+    "titulo": "¿De dónde vino el ajuste? Las cuentas fiscales de 2026, la ejecución del presupuesto y la deuda flotante",
+    "url": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-279-de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante.pdf"
+  },
+  "nota": "Véase la nota 11 del Asunto Público N.º 279."
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "ap-279-mapa-municipios",
+  "titulo": "Bolivia: ejecución del presupuesto de los gobiernos municipales e indígenas al 30 de septiembre de 2026",
+  "subtitulo": "Devengado en porcentaje del presupuesto vigente, por municipio. A la derecha, las nueve capitales y El Alto; la línea punteada es la ejecución que se esperaría en un año normal",
+  "categoria": "fiscal",
+  "fuente": "Fuente: Elaboración propia con base en el MEFP, SIGEP, Estadísticas de Presupuesto y Ejecución por Entidad (corte del 30 de septiembre de 2026). Las 343 unidades son los 339 municipios y cuatro territorios indígena originario campesinos que el INE codifica aparte; polígonos de la espina municipal de POPULI sobre el Atlas Municipal de los ODS (SDSN Bolivia). La ejecución esperada es la de un año normal para los municipios. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 279.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-279",
+    "Bolivia",
+    "municipios",
+    "ejecución presupuestaria",
+    "SIGEP",
+    "mapa",
+    "2026"
+  ],
+  "fecha": "2026-12-01",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-279-mapa-municipios.png",
+  "thumb": "thumbs/ap-279-mapa-municipios.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-279/municipios-ejecucion.csv",
+  "grupo": "Asuntos Públicos N.º 279",
+  "enlace": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/#mapa-municipios",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 279",
+  "documento": {
+    "numero": "AP-279",
+    "titulo": "¿De dónde vino el ajuste? Las cuentas fiscales de 2026, la ejecución del presupuesto y la deuda flotante",
+    "url": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-279-de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante.pdf"
+  },
+  "nota": "Véase la nota 11 del Asunto Público N.º 279."
+}

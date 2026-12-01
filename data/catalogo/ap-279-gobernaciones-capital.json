@@ -1,0 +1,34 @@
+{
+  "slug": "ap-279-gobernaciones-capital",
+  "titulo": "Bolivia: gasto de capital de los gobiernos departamentales de enero a agosto, 2025 y 2026",
+  "subtitulo": "Millones de bolivianos, operaciones efectivas de caja de cada gobernación",
+  "categoria": "fiscal",
+  "fuente": "Fuente: Elaboración propia con base en el MEFP, Operaciones efectivas de caja de los gobiernos autónomos departamentales (gestión 2025 y gestión 2026 a agosto, preliminar). Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 279.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-279",
+    "Bolivia",
+    "gobernaciones",
+    "inversión pública",
+    "gasto de capital",
+    "2025",
+    "2026"
+  ],
+  "fecha": "2026-12-01",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-279-gobernaciones-capital.png",
+  "thumb": "thumbs/ap-279-gobernaciones-capital.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-279/gobernaciones-capital.csv",
+  "grupo": "Asuntos Públicos N.º 279",
+  "enlace": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/#gobernaciones-capital",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 279",
+  "documento": {
+    "numero": "AP-279",
+    "titulo": "¿De dónde vino el ajuste? Las cuentas fiscales de 2026, la ejecución del presupuesto y la deuda flotante",
+    "url": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-279-de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante.pdf"
+  },
+  "nota": "Véase la nota 7 del Asunto Público N.º 279."
+}

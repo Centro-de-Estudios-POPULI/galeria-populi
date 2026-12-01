@@ -1,0 +1,36 @@
+{
+  "slug": "ap-279-ajuste-incidencias",
+  "titulo": "Bolivia: incidencia de cada cuenta en la caída del déficit del sector público, enero a agosto de 2026 frente al mismo periodo de 2025",
+  "subtitulo": "Puntos porcentuales del déficit de enero a agosto de 2025. Un valor positivo reduce el déficit: más ingreso o menos gasto",
+  "categoria": "fiscal",
+  "fuente": "Fuente: Elaboración propia con base en el MEFP, Ejecución del Sector Público No Financiero (2026, preliminar), y el IPC del INE. Incidencia: cambio de la cuenta, con el signo del saldo, en porcentaje del déficit de enero a agosto de 2025 (21.233 millones de bolivianos); a precios de 2026, con los montos de 2025 multiplicados por el alza del IPC promedio de enero a agosto (12,0 %). Las incidencias suman la caída del déficit. Impuestos incluye los impuestos sobre hidrocarburos; otros ingresos, las transferencias, los otros ingresos corrientes y los de capital. Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 279.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-279",
+    "Bolivia",
+    "déficit fiscal",
+    "ajuste fiscal",
+    "incidencia",
+    "ingresos",
+    "gasto",
+    "inversión pública",
+    "hidrocarburos",
+    "inflación"
+  ],
+  "fecha": "2026-12-01",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-279-ajuste-incidencias.png",
+  "thumb": "thumbs/ap-279-ajuste-incidencias.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-279/ajuste-incidencias.csv",
+  "grupo": "Asuntos Públicos N.º 279",
+  "enlace": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/#ajuste-incidencias",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 279",
+  "documento": {
+    "numero": "AP-279",
+    "titulo": "¿De dónde vino el ajuste? Las cuentas fiscales de 2026, la ejecución del presupuesto y la deuda flotante",
+    "url": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-279-de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante.pdf"
+  }
+}

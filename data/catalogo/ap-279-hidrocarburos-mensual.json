@@ -1,0 +1,33 @@
+{
+  "slug": "ap-279-hidrocarburos-mensual",
+  "titulo": "Bolivia: venta de hidrocarburos de las empresas públicas y transferencias que reciben del gobierno, por mes, 2024–⁠2026",
+  "subtitulo": "Millones de bolivianos por mes. La venta de hidrocarburos es casi toda de YPFB; las transferencias corrientes que reciben las empresas públicas cubrían el subsidio a los combustibles",
+  "categoria": "fiscal",
+  "fuente": "Fuente: Elaboración propia con base en el MEFP, Ejecución del Sector Público No Financiero, hoja de empresas públicas (2026, preliminar a agosto). Los nuevos precios de los combustibles rigen desde el 18 de diciembre de 2025 (Decretos Supremos 5503 y 5516). Elaboración: Centro de Estudios POPULI · Asuntos Públicos N.º 279.",
+  "tags": [
+    "Asuntos Públicos",
+    "AP-279",
+    "Bolivia",
+    "YPFB",
+    "hidrocarburos",
+    "combustibles",
+    "subsidios",
+    "empresas públicas"
+  ],
+  "fecha": "2026-12-01",
+  "tipo": "ap_lamina",
+  "formato": "lamina_ap",
+  "imagen": "graficas/ap-279-hidrocarburos-mensual.png",
+  "thumb": "thumbs/ap-279-hidrocarburos-mensual.webp",
+  "datos": "https://populi.org.bo/documentos/ap/AP-279/hidrocarburos-mensual.csv",
+  "grupo": "Asuntos Públicos N.º 279",
+  "enlace": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/#hidrocarburos-mensual",
+  "enlace_etiqueta": "Ver en el Asunto Público N.º 279",
+  "documento": {
+    "numero": "AP-279",
+    "titulo": "¿De dónde vino el ajuste? Las cuentas fiscales de 2026, la ejecución del presupuesto y la deuda flotante",
+    "url": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/",
+    "lectura": "https://populi.org.bo/asuntos-publicos/de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante/leer/",
+    "pdf": "https://populi.org.bo/documentos/ap/AP-279-de-donde-vino-el-ajuste-las-cuentas-fiscales-de-2026-la-ejecucion-del-presupuesto-y-la-deuda-flotante.pdf"
+  }
+}
